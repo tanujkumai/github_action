@@ -1,0 +1,16 @@
+name: Validate files
+on: push
+jobs:
+  Validate-files:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: get repo code 
+        uses: actions/checkout@v4
+
+      - name: Validate html file 
+        run: test -f index.html
+
+      - name: Validate js file 
+        run: test -f script.js
+
+  
