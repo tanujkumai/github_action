@@ -22,7 +22,7 @@ jobs:
         run: test -f script.js
 
   Validate-code:
-    # needs: [Validate-html,Validate-js]
+    needs: [Validate-html,Validate-js]
     runs-on: ubuntu-22.04
 
     steps:
