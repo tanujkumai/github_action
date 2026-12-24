@@ -1,5 +1,9 @@
 name: Jobs test
-on: push
+on: 
+  workflow_run:
+    workflow: [Hello World]
+    type:
+      - complete 
 jobs:
   Validate-html:
     runs-on: ubuntu-22.04

@@ -1,5 +1,5 @@
 name: Hello world
-on: workflow_dispatch
+on: push
 
 jobs:
   Hello-World:
