@@ -1,0 +1,36 @@
+name: Jobs test
+on: push
+jobs:
+  Validate-html:
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: get repo code 
+        run: actions/checkout@v4
+
+      - name: Validate html file
+        run: test -f index.html
+    
+  Validate-js:
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: get repo code
+        run: actions/checkout@v4
+
+      - name: Validate js file 
+        run: test -f script.js
+
+  Validate-code:
+    # needs: [Validate-html,Validate-js]
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: get repo code 
+        run: actions/checkout@v4
+
+      - name: Validate js code
+        run: node --check script.js
+
+      - name: Validate html code 
+        run: npx htmlhint index.html
