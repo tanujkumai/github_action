@@ -2,8 +2,8 @@ name: Jobs test
 on: 
   workflow_run:
     workflows: [Hello world]
-    type:
-      - complete 
+    types: 
+      - completed
 jobs:
   Validate-html:
     runs-on: ubuntu-22.04
