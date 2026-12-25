@@ -9,4 +9,4 @@ jobs:
       - name: Hello world Github Action
         run: echo "Hello world! This is my first github action workflow"
       - name: Job failed intensionally 
-        run: exit 1
+        run: exit 0
